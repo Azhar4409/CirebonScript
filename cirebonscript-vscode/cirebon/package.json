@@ -1,0 +1,24 @@
+{
+  "name": "cirebon",
+  "displayName": "Cirebon Script",
+  "description": "Cirebon Script language support inspired by Cirebon local culture",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "main": "./src/extension.js",
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [{
+      "id": "cirebon",
+      "aliases": ["Cirebon Script", "cirebon"],
+      "extensions": [".cbn"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "cirebon",
+      "scopeName": "source.cirebon",
+      "path": "./syntaxes/cirebon.tmLanguage.json"
+    }]
+  }
+}

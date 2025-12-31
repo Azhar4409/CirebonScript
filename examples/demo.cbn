@@ -1,0 +1,13 @@
+sing a iku 10
+sing b iku 10
+sing c iku a + b
+sing d iku a * b
+
+tulis c
+tulis d
+
+ari c > 20
+    tulis "gede"
+ari beli
+    tulis "kecil"
+wis

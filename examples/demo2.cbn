@@ -1,0 +1,9 @@
+sing a iku 10
+sing b iku 5
+sing c iku a + b + 3
+sing d iku a + b * 2
+sing e iku a * b + 2
+
+tulis c
+tulis d
+tulis e
